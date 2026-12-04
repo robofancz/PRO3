@@ -38,3 +38,5 @@ try:
     print("Zadane cislo + 1 je: ", cislo1)
 except ValueError:
     print("Neplatne vstupni hodnoty.")
+
+print("\n")

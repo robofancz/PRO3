@@ -1,6 +1,6 @@
 '''
 Název : Generování zpráv na základě teploty - vnořené podmíněné příkazy a parametrizace
-Autor : Jan Chaloupka
+Autor : Martin Doulík
 
 Popis : Program vyžádá od uživatele zadání teploty a podle její velikosti vypíše 2 typy informací
          1) o pásmu teploty (teplé, nula, studené)
@@ -21,9 +21,9 @@ Zadání: Text původního zadání
             f.	Studené pásmo   0 až -10 => mrzne         => varování = nechoď bez čepice
             g.	Studené pásmo -10 a méně => arktida       => varování = vůbec nevycházej
 
-Verze : 1.0 250914 = podle zadání
-        2.0 250914 = testovat jen jednu hranici pásma
-        3.0 250914 = hranice pásem v proměnných 
+Verze : 1.0 261204 = podle zadání
+        2.0 261204 = testovat jen jednu hranici pásma
+        3.0 261204 = hranice pásem v proměnných 
         4.0 = správná (hierarchická) konstrukce názvů
         5.0 = texty zpráv definovat na začátku v datech
         6.0 = definice hranic pásem a textů zpráv v jedné řádce, také printy v podmíněných příkazech v jedné řádce, grafické oddělení sekcí
@@ -31,5 +31,28 @@ Verze : 1.0 250914 = podle zadání
         8.0 = místo indexů do seznamu použij pojmenovné konstanty
         9.0 = strukturované proměnné z V7 dát do slovníku a adresování dat pásem udělat přes klíče slovníku
 
-Datum : 30.11.2025
+Datum : 4.12.2026
 '''
+while True:
+   teplota = int(input("Zadej venkovní teplotu: "))
+
+   if teplota == 0:
+      print("Nula stupňů \nPOZOR hrozí námraza")
+   elif teplota > 0:
+      print ("Teplé pásmo \nTeplota je kladná")
+      if teplota < 18:
+         print("Teplé pásmo, Je chladno, POZOR dobře se obleč")
+      elif teplota < 25:
+         print("Teplé pásmo, Je pohoda, žádné varování")
+      elif teplota < 40:
+         print("Je horko, POZOR nezapomeň na pití")
+      elif teplota < 100:
+         print("Pekelné vedro, POZOR vůbec nevycházej")
+      else:
+         print("Vaří se voda, POZOR vůbec nevycházej")
+   else:
+      print("Studené pásmo \nTeplota je záporná")   
+      if teplota < -10:
+         print("Studené pásmo, arktida, POZOR vůbec nevycházej")
+      else:
+         print("Studené pásmo, mrzne, POZOR nechoď bez čepice")
