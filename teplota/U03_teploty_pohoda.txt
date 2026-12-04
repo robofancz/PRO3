@@ -1,0 +1,6 @@
+Napiš konzolový program, který požádá od uživatele zadání roèního období a aktuální teploty. Pak mu vypíše informaci, zda teplota leží v pásmu pøívìtivých teplot pro dané období.
+
+1) V programu vytvoø hlavièku odpovídající zadanému vzoru pøipravenou pro záznam zmìn ve vývojových verzích programu.
+2) Pro bìh programu a pro uložení jeho parametrù navrhni vhodnì nazvané konstanty a promìnné. V komentáøi pod hlavièkou popiš systém použitý pro vytváøení potøebných zkratek a názvù. Pak deklaruj potøebné promìnné a konstanty s popisem jejich významu (datový slovník).
+3) Roèní období se bude zadávat èíslem 1-4.
+4) Za pøívìtivé teploty se bude považovat rozpìtí 1=Jaro(7–15), Léto(18–22), Podzim(6–14), Zima(0–5).
