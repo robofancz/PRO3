@@ -21,15 +21,7 @@ Zadání: Text původního zadání
             f.	Studené pásmo   0 až -10 => mrzne         => varování = nechoď bez čepice
             g.	Studené pásmo -10 a méně => arktida       => varování = vůbec nevycházej
 
-Verze : 1.0 261204 = podle zadání
-        2.0 261204 = testovat jen jednu hranici pásma
-        3.0 261204 = hranice pásem v proměnných 
-        4.0 = správná (hierarchická) konstrukce názvů
-        5.0 = texty zpráv definovat na začátku v datech
-        6.0 = definice hranic pásem a textů zpráv v jedné řádce, také printy v podmíněných příkazech v jedné řádce, grafické oddělení sekcí
-        7.0 = nahrazení několika jednoduchých proměnných jednoho (sub)pásma jednou strukturaovanou proměnnou
-        8.0 = místo indexů do seznamu použij pojmenovné konstanty
-        9.0 = strukturované proměnné z V7 dát do slovníku a adresování dat pásem udělat přes klíče slovníku
+Verze : 1.0 261204 = podle zadání, testování, final
 
 Datum : 4.12.2026
 '''
