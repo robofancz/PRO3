@@ -1,0 +1,44 @@
+== Základní zadání ==
+
+Zákazník má vysoké účty za plyn, proto chce nějakým program, který by uměl získávat z jeho plynového kotle průběžně informace o jeho výkonu.
+Udělej analýzu potřeb zákazníka, situace u něj a zjisti od něj případně i z jiných zdrojů informace potřebné k navržení vhodných řešení.
+Analýzu a vše důležité zaznamenávej do dokumentu, popisujícího postup práce a všechny relevantní informace.
+Navrhni zákazníkovy několik možných řešení, vysvětli jejich výhody, nevýhody a náročnost.
+Porovnej varianty a doporuč nejvhodnější.
+
+== Obsah dokumentu ==
+
+Na začátku dokumentu bude uvedena známka, kterou by autor dokumentu OBJEKTIVNĚ hodnotil jím odevzdanou práci, pokud by byl učitelem.
+
+Informace zapisuj do Word dokumentu s názvem <třída.skupina>\_<příjmení>\_<časové razítko>\_U02\_kotel\_zadani.docx
+S dokumentem pracuj na svém disku S: a před koncem hodiny ulož aktuální stav (se správným časovým razítkem) do adresáře **hodina** své skupiny na disku Z:
+
+Navrhni přehlednou strukturu dokumentu tak, aby obsahoval alespoň následující informace v podobě umožňující předání rozpracovaného projektu jinému řešiteli.
+
+ 1) potřeby uživatele
+ 2) upřesňující otázky a odpovědi uživatele na ně
+ 3) seznam použitých podkladů - zdroje a odkazy na ně, použití AI (na co, jak a k čemu použito)
+ 4) záznam postup analýzy problému
+ 5) návrh možných řešení
+    - jejich výhody, nevýhod
+    - co bude pro toto řešení potřeba doplnit a zajistit
+    - navrhni a vysvětli způsob/algoritmus získání informací vyžadovaných uživatelem (NUTNÉ)
+    - jaké budou orientační náklady jednotlivých řešení
+    - posuď každé řešení podle vhodnosti pro klienta
+ 6) jakou cenu byste zákazníkovi za svou práci účtovali (NUTNÉ) za
+    - tuto fázi práce
+    - celou zakázky
+    uveď pravidla pro určení ceny a orientačně navrhni částky
+
+== Hodnocení ==
+
+Neodevzdání práce, vydávání cizí (včetně AI) práce za vlastní = hodnocení známkou 5 (platí i pro původního autora).
+Hodnocení dokumentu  bude vycházet z těchto kritérií.
+
+* systematičnost a strukturovanost analýzy, postupů, navržených řešení a tohoto dokumentu
+* kvalita a úplnost záznamu informací z jednání s klientem i postupu analýzy problému
+* vhodnost dokumentu pro předání úlohy jinému řešiteli
+* kvalita, míra zpracování, posouzení vhodnosti i počet možných řešení
+* kvalita doporučení zákazníkovi
+
+Kromě známky za dokument bude vylosováno několik studentů, kteří dostanou známku za schopnost obhájit svou práci, nebo její část.
