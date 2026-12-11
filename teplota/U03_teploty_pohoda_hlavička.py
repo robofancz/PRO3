@@ -22,29 +22,35 @@ Zadání: Text původního zadání
             g.	Studené pásmo -10 a méně => arktida       => varování = vůbec nevycházej
 
 Verze : 1.0 261204 = podle zadání, testování, final
+Verze : 1.1 261211 = added while loop repeat until 9 is entered
 
 Datum : 4.12.2026
 '''
-while True:
-   teplota = int(input("Zadej venkovní teplotu: "))
+def teplota_pohoda():
+   teplota = 0
+   while teplota != 9:
+      teplota = int(input("Zadej venkovní teplotu: "))
 
-   if teplota == 0:
-      print("Nula stupňů \nPOZOR hrozí námraza")
-   elif teplota > 0:
-      print ("Teplé pásmo \nTeplota je kladná")
-      if teplota < 18:
-         print("Teplé pásmo, Je chladno, POZOR dobře se obleč")
-      elif teplota < 25:
-         print("Teplé pásmo, Je pohoda, žádné varování")
-      elif teplota < 40:
-         print("Je horko, POZOR nezapomeň na pití")
-      elif teplota < 100:
-         print("Pekelné vedro, POZOR vůbec nevycházej")
+      if teplota == 0:
+         print("Nula stupňů \nPOZOR hrozí námraza")
+      elif teplota > 0:
+         print ("Teplé pásmo \nTeplota je kladná")
+         if teplota < 18:
+            print("Teplé pásmo, Je chladno, POZOR dobře se obleč")
+         elif teplota < 25:
+            print("Teplé pásmo, Je pohoda, žádné varování")
+         elif teplota < 40:
+            print("Je horko, POZOR nezapomeň na pití")
+         elif teplota < 100:
+            print("Pekelné vedro, POZOR vůbec nevycházej")
+         else:
+            print("Vaří se voda, POZOR vůbec nevycházej")
       else:
-         print("Vaří se voda, POZOR vůbec nevycházej")
-   else:
-      print("Studené pásmo \nTeplota je záporná")   
-      if teplota < -10:
-         print("Studené pásmo, arktida, POZOR vůbec nevycházej")
-      else:
-         print("Studené pásmo, mrzne, POZOR nechoď bez čepice")
+         print("Studené pásmo \nTeplota je záporná")   
+         if teplota < -10:
+            print("Studené pásmo, arktida, POZOR vůbec nevycházej")
+         else:
+            print("Studené pásmo, mrzne, POZOR nechoď bez čepice")
+   print("Konec programu z důvodu zadání čísla 9")
+
+teplota_pohoda()
