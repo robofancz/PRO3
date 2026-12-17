@@ -1,0 +1,2 @@
+Uprav program tak, aby v pøípadì teploty mimo pásmy pohody vypsal, zda je teplota nad, nebo pod pásmem.
+Pak by mìl vypsat informaci, zda našel nìjaké jiné období, pro které by byla teplota v pásmu pohody.
