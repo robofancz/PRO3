@@ -21,9 +21,9 @@ Zadání: Text původního zadání
             f.	Studené pásmo   0 až -10 => mrzne         => varování = nechoď bez čepice
             g.	Studené pásmo -10 a méně => arktida       => varování = vůbec nevycházej
 
-Verze : 1.0 261204 = podle zadání, testování, final
-Verze : 1.1 261211 = added while loop repeat until 9 is entered
-Verze : 1.2 261217 = 
+Verze : 1.0 261204 = podle zadání, testování
+Verze : 1.1 261211 = konec programu při zadání čísla 9, upravené výpisy pro jednotlivá roční období, doplněna kontrola, zda teplota odpovídá jinému ročnímu období
+Verze : 1.2 261217 = zadání teploty je doplněna kontrola, zda teplota odpovídá jinému ročnímu období
 
 Datum : 4.12.2026
 '''
