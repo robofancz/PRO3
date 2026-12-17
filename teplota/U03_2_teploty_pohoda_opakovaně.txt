@@ -1,0 +1,3 @@
+Uprav program tak, aby probíhal opakovanì tak dlouho, dokud nebude zadáno èíslo období 9.
+Pøíslušnì uprav i výpisy programu.
+Doplò verzi do hlavièky a doplò i název souboru na U03_2_
