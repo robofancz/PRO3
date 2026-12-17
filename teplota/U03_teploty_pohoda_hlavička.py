@@ -23,6 +23,7 @@ Zadání: Text původního zadání
 
 Verze : 1.0 261204 = podle zadání, testování, final
 Verze : 1.1 261211 = added while loop repeat until 9 is entered
+Verze : 1.2 261217 = 
 
 Datum : 4.12.2026
 '''
