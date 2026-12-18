@@ -21,37 +21,65 @@ Zadání: Text původního zadání
             f.	Studené pásmo   0 až -10 => mrzne         => varování = nechoď bez čepice
             g.	Studené pásmo -10 a méně => arktida       => varování = vůbec nevycházej
 
-Verze : 1.0 261204 = podle zadání, testování, final
-Verze : 1.1 261211 = added while loop repeat until 9 is entered
-Verze : 1.2 261217 = 
+Verze : 1.0 261204 = podle zadání, testování
+Verze : 1.1 261211 = konec programu při zadání čísla 9, upravené výpisy pro jednotlivá roční období, doplněna kontrola, zda teplota odpovídá jinému ročnímu období
+Verze : 1.2 261217 = zadání teploty je doplněna kontrola, zda teplota odpovídá jinému ročnímu období
 
 Datum : 4.12.2026
 '''
 def teplota_pohoda():
-   teplota = 0
-   while teplota != 9:
+   while True:
+      obdobi = int(input("Zadej období (1 Jaro, 2 léto, 3 podzim, 4 zima, 9 konec): "))
+      if obdobi == 9:
+         break
       teplota = int(input("Zadej venkovní teplotu: "))
+      match obdobi:
+         case 1:
+            if 7 <= teplota <= 15:
+               print("Jaro, teplota je přívětivá")
+            elif teplota < 7:
+               print("Jaro, teplota je nepřívětivá, je pod ideálním pásmem pro toto roční období")
+            else:
+               print("Jaro, teplota je nepřívětivá, je nad ideálním pásmem pro toto roční období")
+         case 2:
+            if 18 <= teplota <= 22:
+               print("Léto, teplota je přívětivá")
+            elif teplota < 18:
+               print("Léto, teplota je nepřívětivá, je pod ideálním pásmem pro toto roční období")
+            else:
+               print("Léto, teplota je nepřívětivá, je nad ideálním pásmem pro toto roční období")
+         case 3:
+            if 6 <= teplota <= 14:
+               print("Podzim, teplota je přívětivá")
+            elif teplota < 6:
+               print("Podzim, teplota je nepřívětivá, je pod ideálním pásmem pro toto roční období")
+            else:
+               print("Podzim, teplota je nepřívětivá, je nad ideálním pásmem pro toto roční období")
+         case 4:
+            if 0 <= teplota <= 5:
+               print("Zima, teplota je přívětivá")
+            elif teplota < 0:
+               print("Zima, teplota je nepřívětivá, je pod ideálním pásmem pro toto roční období")
+            else:
+               print("Zima, teplota je nepřívětivá, je nad ideálním pásmem pro toto roční období")
+         case _:
+            print("Neplatné období, zadej číslo 1–4.")
+            continue
 
-      if teplota == 0:
-         print("Nula stupňů \nPOZOR hrozí námraza")
-      elif teplota > 0:
-         print ("Teplé pásmo \nTeplota je kladná")
-         if teplota < 18:
-            print("Teplé pásmo, Je chladno, POZOR dobře se obleč")
-         elif teplota < 25:
-            print("Teplé pásmo, Je pohoda, žádné varování")
-         elif teplota < 40:
-            print("Je horko, POZOR nezapomeň na pití")
-         elif teplota < 100:
-            print("Pekelné vedro, POZOR vůbec nevycházej")
-         else:
-            print("Vaří se voda, POZOR vůbec nevycházej")
-      else:
-         print("Studené pásmo \nTeplota je záporná")   
-         if teplota < -10:
-            print("Studené pásmo, arktida, POZOR vůbec nevycházej")
-         else:
-            print("Studené pásmo, mrzne, POZOR nechoď bez čepice")
+      # Kontrola, zda teplota odpovídá jinému ročnímu období
+      jina_obdobi = []
+      if obdobi != 1 and 7 <= teplota <= 15:
+         jina_obdobi.append("jaro")
+      if obdobi != 2 and 18 <= teplota <= 22:
+         jina_obdobi.append("léto")
+      if obdobi != 3 and 6 <= teplota <= 14:
+         jina_obdobi.append("podzim")
+      if obdobi != 4 and 0 <= teplota <= 5:
+         jina_obdobi.append("zima")
+
+      if jina_obdobi:
+         print("Tato teplota by byla přívětivá pro: "+", ".join(jina_obdobi))
+
    print("Konec programu z důvodu zadání čísla 9")
 
 teplota_pohoda()
